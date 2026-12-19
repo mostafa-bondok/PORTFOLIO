@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mostafa Bondok – front-end developer. I turn Figma designs into fast, responsive websites.">
+    <meta name="theme-color" content="#07041a">
+    <title>Mostafa Bondok | Front-end Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+<div id="loader" aria-hidden="true">
+    <pre id="term"></pre>
+</div>
+<noscript><style>#loader{display:none}body.loading{overflow:auto}</style></noscript>
+<div class="cur-ring" id="curRing"></div>
+<div class="cur-dot" id="curDot"></div>
+
+<header class="header" id="header">
+    <a href="#home" class="logo" aria-label="bondok, back to top"><span class="lt lt-l">&lt;</span><span class="logo-t" data-text="bondok">bondok</span><span class="lt lt-r">/&gt;</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav class="navigation" id="nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-text">
+        <p class="badge"><span class="pulse"></span>Available for new projects</p>
+        <p class="hello">Hello, I'm Mostafa</p>
+        <h1>I build websites<br>people <span id="typed"></span><span class="cursor">|</span></h1>
+        <p class="lead">Front-end developer. I turn Figma designs into clean, fast and fully responsive websites.</p>
+        <div class="hero-actions">
+            <a href="#projects" class="btn">View my work</a>
+            <a href="#contact" class="btn btn-ghost">Contact me</a>
+        </div>
+        <div class="social-icons">
+            <!-- ضع روابط حساباتك الحقيقية بدل # -->
+            <a href="https://www.instagram.com/mostafa__pondok/?hl=ar" aria-label="Instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/201210029835" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=61583338263947" aria-label="Facebook" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+    </div>
+    <div class="hero-photo">
+        <div class="glow"></div>
+        <div class="fx" aria-hidden="true">
+            <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+            <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="dot d4"></span>
+        </div>
+        <div class="me" id="me">
+            <img src="images/me.webp" alt="Mostafa Bondok, front-end developer" width="870" height="1509">
+        </div>
+    </div>
+</section>
+
+<div class="stack" aria-label="Tools I use">
+    <span><i class="fa-brands fa-html5"></i> HTML5</span>
+    <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+    <span><i class="fa-brands fa-js"></i> JavaScript</span>
+    <span><i class="fa-brands fa-figma"></i> Figma</span>
+    <span><i class="fa-brands fa-git-alt"></i> Git</span>
+</div>
+
+<section class="section" id="services">
+    <h2 class="title">Services</h2>
+    <p class="subtitle">What I can do for your project</p>
+    <div class="grid">
+        <article class="card">
+            <div class="icon"><i class="fa-solid fa-code"></i></div>
+            <h3>UI to Code</h3>
+            <p>Converting Figma designs into clean and accurate HTML &amp; CSS code.</p>
+        </article>
+        <article class="card">
+            <div class="icon"><i class="fa-solid fa-laptop"></i><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <h3>Responsive Design</h3>
+            <p>Creating fully responsive websites for mobile, tablet, and desktop.</p>
+        </article>
+        <article class="card">
+            <div class="icon"><i class="fa-solid fa-rocket"></i></div>
+            <h3>Performance</h3>
+            <p>Optimizing website speed and performance for a better user experience.</p>
+        </article>
+    </div>
+</section>
+
+<section class="section alt" id="workflow">
+    <h2 class="title">How I work</h2>
+    <p class="subtitle">AI-assisted. Human-reviewed.</p>
+    <div class="grid">
+        <article class="card">
+            <div class="icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3>I use AI</h3>
+            <p>AI tools help me move faster with drafts, ideas and repetitive work.</p>
+        </article>
+        <article class="card">
+            <div class="icon"><i class="fa-solid fa-user-check"></i></div>
+            <h3>I review every line</h3>
+            <p>I read and check all the code myself, using my own experience, before it ships.</p>
+        </article>
+        <article class="card">
+            <div class="icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Code I stand behind</h3>
+            <p>You get clean code that I can explain, fix and extend.</p>
+        </article>
+    </div>
+</section>
+
+<section class="section" id="projects">
+    <h2 class="title">Projects</h2>
+    <p class="subtitle">A few things I've built</p>
+    <div class="grid projects-grid">
+        <!-- غيّر الصورة والعنوان والرابط لكل مشروع -->
+        <article class="project">
+            <div class="project-image"><img src="images/7ed5072f-baea-4040-ae1c-80d988f451ea.webp" alt="Portfolio website preview" loading="lazy"></div>
+            <div class="project-info">
+                <p class="project-category">eldawly</p>
+                <div class="project-title">
+                    <h3>accessories website</h3>
+                    <a href="https://mostafa-bondok.github.io/accessories_website/" class="view-project" target="_blank">View project</a>
+                </div>
+            </div>
+        </article>
+        <article class="project">
+            <div class="project-image"><img src="images/bbba1849-fe12-4cb6-acde-444234fbc3f0.webp" alt="Portfolio website preview" loading="lazy"></div>
+            <div class="project-info">
+                <p class="project-category">ilaiha</p>
+                <div class="project-title">
+                    <h3>flower shop website</h3>
+                    <a href="https://mostafa-bondok.github.io/ilaiha_store/" class="view-project" target="_blank">View project</a>
+                </div>
+            </div>
+        </article>
+        <article class="project">
+            <div class="project-image"><img src="images/db437089-3c2c-4acb-b2ec-670a84059472.webp" alt="Portfolio website preview" loading="lazy"></div>
+            <div class="project-info">
+                <p class="project-category">streetweare</p>
+                <div class="project-title">
+                    <h3>clothing website</h3>
+                    <a href=" https://mostafa-bondok.github.io/streetwear_store/" class="view-project" target="_blank">View project</a>
+                </div>
+            </div>
+        </article>
+    </div>
+    <div class="dots" id="dots" aria-hidden="true"></div>
+</section>
+
+<section class="section alt" id="contact">
+    <h2 class="title">Contact</h2>
+    <p class="subtitle">Have a project in mind? Let's talk.</p>
+    <div class="grid contact-grid">
+        <a class="card contact-card" href="https://wa.me/201210029835" target="_blank" rel="noopener">
+            <div class="icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <h3>WhatsApp</h3>
+            <p>01210029835</p>
+        </a>
+        <a class="card contact-card" href="https://mail.google.com/mail/?view=cm&fs=1&to=mostafa.bondo2k@gmail.com" target="_blank" rel="noopener">
+            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+            <h3>Email</h3>
+            <p class="email">mostafa.bondo2k@gmail.com</p>
+        </a>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <p>&copy; <span id="year">2026</span> <span class="brand">Bondok</span>. All rights reserved.</p>
+    <div class="social-icons2">
+        <a href="#" aria-label="Instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/201210029835" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="Facebook" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+    </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/201210029835" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<nav class="bottom-nav" id="bottomNav" aria-label="Mobile navigation">
+    <a href="#home" class="active"><i class="fa-solid fa-house"></i><span>Home</span></a>
+    <a href="#services"><i class="fa-solid fa-layer-group"></i><span>Services</span></a>
+    <a href="#projects"><i class="fa-solid fa-folder-open"></i><span>Projects</span></a>
+    <a href="#contact"><i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+</nav>
+
+<script>
+    // mobile menu
+    const menuBtn = document.getElementById('menuBtn');
+    const nav = document.getElementById('nav');
+    menuBtn.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', open);
+        menuBtn.firstElementChild.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+    });
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', false);
+        menuBtn.firstElementChild.className = 'fa-solid fa-bars';
+    }));
+
+    // header shadow on scroll
+    const header = document.getElementById('header');
+    const progress = document.getElementById('progress');
+    addEventListener('scroll', () => {
+        header.classList.toggle('scrolled', scrollY > 20);
+        const max = document.documentElement.scrollHeight - innerHeight;
+        progress.style.setProperty('--p', max > 0 ? Math.min(scrollY / max, 1) : 0);
+    }, { passive: true });
+
+    // typing effect
+    const words = ['love to use.', 'trust.', 'remember.'];
+    const el = document.getElementById('typed');
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (still) { el.textContent = words[0]; }
+    else {
+        let w = 0, c = 0, del = false;
+        (function type() {
+            el.textContent = words[w].slice(0, c);
+            if (!del && c === words[w].length) { del = true; return setTimeout(type, 1600); }
+            if (del && c === 0) { del = false; w = (w + 1) % words.length; }
+            c += del ? -1 : 1;
+            setTimeout(type, del ? 45 : 90);
+        })();
+    }
+
+    // hero photo reacts to the mouse
+    const photo = document.querySelector('.hero-photo'), me = document.getElementById('me');
+    if (!still && matchMedia('(hover:hover)').matches) {
+        addEventListener('mousemove', e => {
+            const r = photo.getBoundingClientRect();
+            const dx = (e.clientX - (r.left + r.width / 2)) / innerWidth;
+            const dy = (e.clientY - (r.top + r.height / 2)) / innerHeight;
+            me.style.transform = `perspective(900px) rotateY(${dx * 12}deg) rotateX(${-dy * 6}deg)`;
+            photo.style.setProperty('--gx', (dx * 90) + 'px');
+            photo.style.setProperty('--gy', (dy * 60) + 'px');
+            photo.style.setProperty('--fx', (dx * -50) + 'px');
+            photo.style.setProperty('--fy', (dy * -35) + 'px');
+        }, { passive: true });
+        document.addEventListener('mouseleave', () => {
+            me.style.transform = '';
+            ['--gx','--gy','--fx','--fy'].forEach(v => photo.style.setProperty(v, '0px'));
+        });
+    }
+
+    // ---- terminal loader (one quick line) ----
+    (function () {
+        const loader = document.getElementById('loader'), term = document.getElementById('term');
+        const done = () => { loader.classList.add('hide'); document.body.classList.remove('loading'); setTimeout(() => loader.remove(), 600); };
+        let seen = false; try { seen = sessionStorage.getItem('seen'); sessionStorage.setItem('seen', '1'); } catch (e) {}
+        if (still || seen) return done();
+        const line = '> console.log("welcome to bondok");';
+        let c = 0;
+        setTimeout(done, 2500); // safety
+        (function type() {
+            c++; term.textContent = line.slice(0, c) + '▍';
+            if (c >= line.length) return setTimeout(done, 350);
+            setTimeout(type, 16);
+        })();
+    })();
+
+    // ---- custom cursor (real mouse on a wide screen only) ----
+    if (!still) {
+        const ring = document.getElementById('curRing'), dot = document.getElementById('curDot');
+        let mx = 0, my = 0, rx = 0, ry = 0, on = false;
+        addEventListener('pointermove', e => {
+            if (e.pointerType !== 'mouse' || innerWidth <= 780) return;
+            if (!on) { on = true; rx = mx = e.clientX; ry = my = e.clientY; document.body.classList.add('has-cursor'); (function loop() { rx += (mx - rx) * .16; ry += (my - ry) * .16; ring.style.transform = `translate(${rx}px,${ry}px)`; requestAnimationFrame(loop); })(); }
+            mx = e.clientX; my = e.clientY;
+            dot.style.transform = `translate(${mx}px,${my}px)`;
+            document.body.classList.add('cursor-on');
+        }, { passive: true });
+        document.addEventListener('mouseleave', () => document.body.classList.remove('cursor-on'));
+        document.addEventListener('mouseover', e => ring.classList.toggle('big', !!e.target.closest('a,button')));
+        addEventListener('pointerdown', e => { if (e.pointerType === 'touch') { on = false; document.body.classList.remove('has-cursor', 'cursor-on'); } }, { passive: true });
+    }
+
+    // ---- spotlight inside cards ----
+    document.querySelectorAll('.card, .project').forEach(el => el.addEventListener('mousemove', e => {
+        const r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    }, { passive: true }));
+
+    // ======== phone features ========
+    document.documentElement.classList.add('js');
+    const phone = matchMedia('(max-width:780px)');
+    const coarse = matchMedia('(pointer:coarse)').matches;
+
+    // reveal on scroll
+    const rv = document.querySelectorAll('.title, .subtitle, .card, .project, .stack');
+    rv.forEach(n => n.classList.add('reveal'));
+    const rio = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); rio.unobserve(en.target); } }), { threshold: .15 });
+    rv.forEach(n => rio.observe(n));
+
+    // active item in the bottom bar
+    const links = [...document.querySelectorAll('#bottomNav a')];
+    const sio = new IntersectionObserver(es => es.forEach(en => {
+        if (en.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    ['home', 'services', 'projects', 'contact'].forEach(id => sio.observe(document.getElementById(id)));
+
+    // projects: dots follow the swipe
+    const track = document.querySelector('.projects-grid'), dotsEl = document.getElementById('dots');
+    const cards = [...track.children];
+    cards.forEach(() => dotsEl.appendChild(document.createElement('i')));
+    const dots = [...dotsEl.children];
+    function setDot() {
+        const mid = track.scrollLeft + track.clientWidth / 2;
+        let best = 0, bd = 1e9;
+        cards.forEach((c, i) => { const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid); if (d < bd) { bd = d; best = i; } });
+        dots.forEach((d, i) => d.classList.toggle('on', i === best));
+    }
+    track.addEventListener('scroll', () => requestAnimationFrame(setDot), { passive: true });
+    addEventListener('resize', setDot); setDot();
+
+    // photo drifts while scrolling (phone only)
+    addEventListener('scroll', () => {
+        if (!phone.matches || still) return;
+        photo.style.setProperty('--sy', Math.min(scrollY, 500) * .12 + 'px');
+    }, { passive: true });
+
+    // tilt the phone => photo moves (gyroscope)
+    if (coarse && !still && 'DeviceOrientationEvent' in window) {
+        const onTilt = e => {
+            if (e.gamma == null) return;
+            const gx = Math.max(-1, Math.min(1, e.gamma / 30)), gy = Math.max(-1, Math.min(1, ((e.beta || 45) - 45) / 30));
+            me.style.transform = `perspective(900px) rotateY(${gx * 10}deg) rotateX(${-gy * 5}deg)`;
+            photo.style.setProperty('--gx', gx * 70 + 'px'); photo.style.setProperty('--gy', gy * 45 + 'px');
+            photo.style.setProperty('--fx', gx * -45 + 'px'); photo.style.setProperty('--fy', gy * -30 + 'px');
+        };
+        if (typeof DeviceOrientationEvent.requestPermission === 'function') {
+            document.addEventListener('click', function ask() {
+                document.removeEventListener('click', ask);
+                DeviceOrientationEvent.requestPermission().then(s => { if (s === 'granted') addEventListener('deviceorientation', onTilt); }).catch(() => {});
+            });
+        } else addEventListener('deviceorientation', onTilt);
+    }
+
+    // touch ripple + tiny vibration on cards
+    if (coarse) document.querySelectorAll('.card, .project').forEach(el => el.addEventListener('pointerdown', e => {
+        const r = el.getBoundingClientRect(), s = document.createElement('span');
+        s.className = 'ripple'; s.style.left = (e.clientX - r.left) + 'px'; s.style.top = (e.clientY - r.top) + 'px';
+        el.appendChild(s); setTimeout(() => s.remove(), 700);
+        if (navigator.vibrate) navigator.vibrate(10);
+    }, { passive: true }));
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
